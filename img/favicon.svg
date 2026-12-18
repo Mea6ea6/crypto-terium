@@ -1,0 +1,31 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_396_102)">
+<mask id="mask0_396_102" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="0" width="25" height="24">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M0.000667572 12L12.0008 0L24.001 12L12.0008 24L0.000667572 12ZM8.54853 11.9994L12.0008 8.5471L15.4531 11.9994L12.0008 15.4516L8.54853 11.9994Z" fill="#C4C4C4"/>
+</mask>
+<g mask="url(#mask0_396_102)">
+<rect width="24" height="24" transform="matrix(-1 0 0 1 24.0005 0)" fill="url(#paint0_radial_396_102)" fill-opacity="0.4"/>
+<path d="M24.0005 12.0002C21.6424 9.64218 17.8192 9.64218 15.4612 12.0002L8.45106 19.0104C8.05342 19.408 8.05342 20.0527 8.45106 20.4503L12.0007 24L24.0005 12.0002Z" fill="url(#paint1_radial_396_102)"/>
+<path d="M15.55 4.98976C15.9477 4.59212 15.9477 3.94743 15.55 3.54979L12.0004 0.000122018L0.000600232 11.9999C2.35867 14.358 6.18184 14.358 8.53991 11.9999L15.55 4.98976Z" fill="url(#paint2_radial_396_102)"/>
+</g>
+</g>
+<defs>
+<radialGradient id="paint0_radial_396_102" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(-15.9995 24) rotate(-22.6199) scale(39 55.0318)">
+<stop stop-color="#FF5BA0"/>
+<stop offset="0.581721" stop-color="#FC5BFF"/>
+<stop offset="1" stop-color="#3984FF"/>
+</radialGradient>
+<radialGradient id="paint1_radial_396_102" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(37.5 21.5) rotate(-174.382) scale(30.6472 78.8049)">
+<stop stop-color="#FF5BA0"/>
+<stop offset="0.581721" stop-color="#FC5BFF"/>
+<stop offset="1" stop-color="#3984FF"/>
+</radialGradient>
+<radialGradient id="paint2_radial_396_102" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(4 14.5) rotate(-61.1134) scale(16.5605 40.2076)">
+<stop stop-color="#4F6BFF"/>
+<stop offset="1" stop-color="#00C4FF"/>
+</radialGradient>
+<clipPath id="clip0_396_102">
+<rect width="24" height="24" fill="white"/>
+</clipPath>
+</defs>
+</svg>
