@@ -31,15 +31,14 @@ Educational layout mockup; not affiliated with the brand; names/logos belong to 
 - Header with anchor navigation (Swap, Token, About) and a "Connect Wallet" button
 - Price chart card for TERR/USDT with 5m / 15m / 1h / 1d tabs (`js/diagram.js` switches between four prepared SVG charts)
 - Swap converter: TRR and SOL fields convert both ways at a fixed rate of 6.27, rounded to 2 decimals; the MAX button fills in 100 TRR (`js/calc.js`)
-- "Get your first Terium for free" promo block and footer
-- Responsive layout: media queries at 1440, 1199, 1024, 840, 768, 580, 490, 465 and 440 px
+- Token promo block, "About the demo" block and footer; the wallet buttons are labelled "(demo)" and do nothing
+- Responsive layout: media queries from 1440 down to 440 px (1199, 1024, 840, 768, 580 ...); no horizontal scroll at 390 and 320 px
 - Inter font loaded from Google Fonts
 
 ## Tech stack
 
 - HTML5, CSS3 (Flexbox, Grid), BEM naming
 - Vanilla JavaScript (tabs, converter)
-- jQuery 3.6 is included from a CDN but not used by the project scripts
 - Git
 
 ## Project structure

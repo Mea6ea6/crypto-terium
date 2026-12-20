@@ -877,3 +877,29 @@ body {
     }
 }
 /* Адаптив */
+/* ---------- Header fit on tablets ---------- */
+.header__logo {
+    flex-shrink: 0;
+}
+
+.header__button span {
+    white-space: nowrap;
+}
+
+@media screen and (max-width: 1024px) {
+    .header__items {
+        gap: 24px;
+    }
+    .header__button {
+        padding: 12px 24px;
+    }
+}
+
+@media screen and (max-width: 840px) and (min-width: 581px) {
+    .header__content {
+        gap: 16px;
+    }
+    .header__items {
+        gap: 16px;
+    }
+}
